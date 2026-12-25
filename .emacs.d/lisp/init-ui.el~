@@ -1,0 +1,15 @@
+;;; init-ui.el --- UI settings -*- lexical-binding: nil; -*-
+
+(custom-set-variables
+ '(column-number-mode t)
+ '(display-time-mode t)
+ '(menu-bar-mode nil)
+ '(scroll-bar-mode nil)
+ '(tool-bar-mode nil)
+ '(show-paren-when-point-inside-paren t)
+ '(truncate-partial-width-windows nil))
+
+(load-theme 'modus-vivendi t)
+
+(provide 'init-ui)
+;;; init-ui.el ends here
