@@ -34,7 +34,8 @@
     (define-key map (kbd "M-f") #'forward-word)
     (define-key map (kbd "M-b") #'backward-word)
     (define-key map "f" #'forward-sexp)
-    (define-key map "F" #'backward-sexp)))
+    (define-key map "F" #'backward-sexp)
+    (define-key map "q" nil)))
 
 (provide 'init-view)
 ;;; init-view.el ends here
